@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.1.0/LeadCatcher-1.1.0.apk",
-  "sha256": "b569225bfc38dbb74c626286ce78f2bbca989327387beceac9427b232d901aba",
-  "listenerApkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.1.0/LeadCatcherListener-1.0.0.apk",
-  "notes": "קריאת וואטסאפ הופרדה לאפליקציית מאזין קטנה (פליי פרוטקט חוסם אפליקציות שקוראות התראות) ונוסף מסך יומן אבחון"
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.2.0/LeadCatcher-1.2.0.apk",
+  "sha256": "9bbe6ba49dfe847b34452a0459fe9f564b58f9af348390fec8dce823e113257d",
+  "listenerApkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.2.0/LeadCatcherListener-1.0.0.apk",
+  "notes": "הדמיית הודעת וואטסאפ ממסך היומן: בדיקה עצמית של כל הצינור בלי צורך בהודעה אמיתית"
 }
