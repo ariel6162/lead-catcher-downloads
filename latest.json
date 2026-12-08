@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.3.0/LeadCatcher-1.3.0.apk",
-  "sha256": "9a58252038f5f00ad5f9d87f668965b59bf04d293985ac242aaee137ec13d73f",
-  "listenerApkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.3.0/LeadCatcherListener-1.0.0.apk",
-  "notes": "חבילת עברית לתמלול: הורדה אוטומטית דרך שירות הדיבור של Google + כפתור הורדה על שיחה שנכשלה, ותיעוד מנוע התמלול (מקומי/ענן) ביומן"
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.4.0/LeadCatcher-1.4.0.apk",
+  "sha256": "c81c4c22e916cf17134bd8da904a7682d714b63132c8adeff0a38b6687c421ee",
+  "listenerApkUrl": "https://github.com/ariel6162/lead-catcher-downloads/releases/download/v1.4.0/LeadCatcherListener-1.0.0.apk",
+  "notes": "תמלול: בחירת מנוע לפי תמיכה בפועל בעברית (שירות ברירת המחדל עם העדפת לא-מקוון), ניסיון תגיות he/iw, ויומן אבחון מרוחק לערוץ פרטי"
 }
